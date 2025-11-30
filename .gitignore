@@ -1,0 +1,25 @@
+# User Configuration (Contains API Keys)
+config.json
+
+# Database (Contains local chat history)
+continuum.db
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Build Artifacts
+dist/
+build/
+*.spec
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Logs
+*.log
